@@ -1,4 +1,4 @@
-# SQURTX Dental Cloud
+#  Dental Cloud
 
 Commercial, multi-tenant dental clinic management SaaS. Arabic-first RTL interface, subscription plans, tenant and branch isolation, clinical records, billing, inventory, laboratory, reports, patient portal, platform administration, and enterprise security controls.
 
